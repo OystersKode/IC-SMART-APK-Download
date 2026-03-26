@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IC-SMART 2026 App</title>
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- QR Code Library for generating dynamic QR Code -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="background">
+        <!-- Abstract background shapes representing organic/sustainability forms -->
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="icon-leaf">
+                    <path d="M2 22C2 22 10 20 12 12C14 4 22 2 22 2C22 2 14 4 12 12C10 20 2 22 2 22Z" stroke="#0a4f48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 12L2 22" stroke="#0a4f48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h1>IC-SMART 2026</h1>
+            </div>
+            <p class="subtitle">International Conference for Sustainability</p>
+        </header>
+
+        <main class="card">
+            <div class="app-info">
+                <h2>Mobile Application</h2>
+                <p>Download the official IC-SMART 2026 application to access the conference schedule, speaker profiles, interactive session maps, and real-time event updates.</p>
+            </div>
+            
+            <div class="download-section">
+                <a href="IC-SMART-2026.apk" id="download-link" class="btn-download" download>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="icon-download">
+                        <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Download APK
+                </a>
+                
+                <p class="link-text">Direct Source Link: <br><a href="IC-SMART-2026.apk" id="direct-url">IC-SMART-2026.apk</a></p>
+            </div>
+
+            <div class="qr-section">
+                <h3>Scan to Download on Mobile</h3>
+                <div class="qr-wrapper">
+                    <div id="qrcode"></div>
+                </div>
+                <p class="instruction">Scan the QR code above with your mobile device's camera to initiate the direct download.</p>
+            </div>
+
+            <div class="info-section">
+                <h3>Installation Guide</h3>
+                
+                <div class="os-section">
+                    <h4>Android Devices</h4>
+                    <ol>
+                        <li>Download the APK file from the source provided.</li>
+                        <li>Locate and open the downloaded APK file.</li>
+                        <li>Select <strong>Settings</strong> and enable <strong>Allow from this source</strong>.</li>
+                        <li>Return to the installer and select <strong>Install</strong>.</li>
+                        <li>Once complete, select <strong>Open</strong> to launch the application.</li>
+                    </ol>
+                </div>
+                
+                <div class="os-section ios-highlight">
+                    <h4>iOS Devices</h4>
+                    <p>Access the official Web Application to ensure compatibility with iOS hardware:</p>
+                    <a href="https://ic-smart.oysterkodeclub.com" target="_blank" rel="noopener noreferrer" class="btn-webapp">
+                        Launch Web Application
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>Account Registration and Authentication</h3>
+                <ol>
+                    <li>Launch the application and select <strong>Sign Up</strong>.</li>
+                    <li><strong>Delegate Registration:</strong> Provide the required information and select <strong>Submit Request</strong>. Your application will be forwarded for administrative review.</li>
+                    <li><strong>Presenter Registration:</strong> Complete the registration form, ensuring the paper title is entered accurately, and select <strong>Submit Request</strong>.</li>
+                    <li>All registration details will be reviewed by the administrative team.</li>
+                    <li>A verification notification will be sent to your registered email address.</li>
+                    <li>Upon successful verification, proceed to login using your credentials.</li>
+                    <li>The application features will now be fully accessible.</li>
+                </ol>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 IC-SMART. All rights reserved for a sustainable future.</p>
+        </footer>
+    </div>
+    
+    <!-- Custom Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
